@@ -38,3 +38,12 @@
 * addProject()
 ### Lecturer
 * addCourse()
+
+## Диаграмма классов после реинжиниринга
+<img width="1920" height="1200" alt="Реинжиниринг_диаграмма" src="https://github.com/user-attachments/assets/52ca6bc6-e4b0-4150-844d-390827b2489f" />
+## Диаграмма прецедентов
+<img width="1920" height="1200" alt="Диаграмма_прецедентов" src="https://github.com/user-attachments/assets/cc586fe7-5fc2-4695-972d-ac281c186428" />
+## Диаграмма последовательностей для сценария "Добавление научного сотрудника на кафедру, вовлечение научного сотрудника в проект, создание преподавателем курса".
+<img width="1920" height="1200" alt="Диаграмма_последовательностей" src="https://github.com/user-attachments/assets/dc561387-c367-4488-8369-3bed7890c55f" />
+## Диаграмма активностей для прикрепления научного сотрудника к кафедре
+<img width="1920" height="1200" alt="Диаграмма_активностей" src="https://github.com/user-attachments/assets/0be3f2b8-7027-4d4e-b2b4-e6618d74dd1e" />
